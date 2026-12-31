@@ -51,9 +51,10 @@ export default function Nav({ onOpenResume }) {
             e.preventDefault();
             window.scrollTo({ top: 0 });
           }}
-          className="mr-auto hidden shrink-0 rounded-lg sm:block"
+          className="group mr-auto hidden shrink-0 items-center gap-3 rounded-lg sm:flex"
         >
           <img src="/favicon.svg" alt="" width="36" height="36" className="h-9 w-9" />
+          <span className="font-semibold text-ink group-hover:text-accent">{profile.name}</span>
         </a>
         <ul className="flex w-full justify-between gap-4 font-medium text-muted sm:w-auto sm:justify-start sm:gap-7">
           {links.map((l) => {

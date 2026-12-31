@@ -44,8 +44,16 @@ export default function Nav({ onOpenResume }) {
         aria-label="Main"
         className="mx-auto flex max-w-5xl items-center justify-between px-5 py-3.5 text-sm"
       >
-        <a href="#top" className="mr-auto hidden font-semibold text-ink hover:text-accent sm:block">
-          {profile.name}
+        <a
+          href="#top"
+          aria-label={`${profile.name}, back to top`}
+          onClick={(e) => {
+            e.preventDefault();
+            window.scrollTo({ top: 0 });
+          }}
+          className="mr-auto hidden shrink-0 rounded-lg sm:block"
+        >
+          <img src="/favicon.svg" alt="" width="36" height="36" className="h-9 w-9" />
         </a>
         <ul className="flex w-full justify-between gap-4 font-medium text-muted sm:w-auto sm:justify-start sm:gap-7">
           {links.map((l) => {

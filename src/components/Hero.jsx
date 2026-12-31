@@ -1,6 +1,6 @@
 import { profile } from "../data/content.js";
 
-export default function Hero({ onOpenResume }) {
+export default function Hero() {
   return (
     <div className="hero-glow">
       <section
@@ -29,15 +29,6 @@ export default function Hero({ onOpenResume }) {
             >
               GitHub ↗
             </a>
-            {profile.resume && (
-              <a
-                href={profile.resume}
-                onClick={onOpenResume}
-                className="rounded-lg bg-white px-4 py-2.5 text-ink shadow-sm ring-1 ring-line hover:ring-slate-300"
-              >
-                Resume
-              </a>
-            )}
           </div>
         </div>
 

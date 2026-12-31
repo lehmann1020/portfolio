@@ -16,9 +16,8 @@ export const profile = {
   headline: "Full-stack developer",
   photo: profilePhoto,
   photoAlt: "Portrait of Matthew Lehmann, smiling, wearing a navy suit and striped tie.",
-  // TODO: replace with your own one-liner
   tagline:
-    "I build web apps with Django, React and PostgreSQL, and I deploy them myself with Docker, Nginx and AWS.",
+    "I build full-stack web applications with Django, React and PostgreSQL, and deploy them across AWS, Render, Vercel and GitHub Pages, using Docker and Nginx where the project calls for it.",
   github: "https://github.com/lehmann1020",
   linkedin: "https://www.linkedin.com/in/matthewjlehmann/",
   email: "matthewjlehmann1@gmail.com",

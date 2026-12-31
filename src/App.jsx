@@ -30,7 +30,7 @@ export default function App() {
       </a>
       <Nav onOpenResume={openResume} />
       <main>
-        <Hero onOpenResume={openResume} />
+        <Hero />
 
         <Section id="projects" title="Projects" tone="sky">
           <div className="grid gap-6 md:grid-cols-2">

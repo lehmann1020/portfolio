@@ -1,6 +1,6 @@
 import { profile } from "../data/content.js";
 
-export default function Hero() {
+export default function Hero({ onOpenResume }) {
   return (
     <div className="hero-glow">
       <section
@@ -13,6 +13,15 @@ export default function Hero() {
             {profile.name}
           </h1>
           <p className="mt-6 text-lg leading-relaxed text-muted sm:text-xl">{profile.tagline}</p>
+          {profile.resume && (
+            <a
+              href={profile.resume}
+              onClick={onOpenResume}
+              className="mt-5 inline-block text-base font-semibold text-accent hover:underline sm:hidden"
+            >
+              View résumé →
+            </a>
+          )}
         </div>
 
         <img

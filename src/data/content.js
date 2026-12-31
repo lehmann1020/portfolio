@@ -30,7 +30,7 @@ export const profile = {
 };
 
 export const about = [
-  "I'm a U.S. Army veteran and a full-stack software engineer, a graduate of Code Platoon's AI Full Stack Software Engineering program. I'm now looking for a junior software engineer role.",
+  "I'm a U.S. Army veteran and a full-stack software engineer, a graduate of Code Platoon's AI Full Stack Software Engineering program. I'm now looking for a software engineer role.",
   "I came to software from a varied career. In the Army I was a cryptologic linguist with Special Operations ground forces, and I've also worked as a Linux system administrator and a financial advisor. I hold a master's in finance from Harvard University and bachelor's degrees in mathematics and in Chinese and Italian, and I studied Arabic at the Defense Language Institute.",
   "That background shapes how I build. My main project, Mandarin Match, grew out of my own years of learning Chinese. It's a vocabulary app where you create categories from a pool of more than 5,000 HSK words and practice them with a tile-matching game. I took it from design to a tested, deployed app, with a React front end, a Django REST API and a PostgreSQL database, and I run it myself on AWS with Docker and Nginx.",
 ];

@@ -17,7 +17,7 @@ export const profile = {
   photo: profilePhoto,
   photoAlt: "Portrait of Matthew Lehmann, smiling, wearing a navy suit and striped tie.",
   tagline:
-    "I build full-stack web applications with Django, React and PostgreSQL, and deploy them across AWS, Render, Vercel and GitHub Pages, using Docker and Nginx where the project calls for it.",
+    "U.S. Army veteran and Code Platoon graduate, open to software engineer roles. I\u00a0design, test and deploy full-stack web applications with Django, React and PostgreSQL.",
   github: "https://github.com/lehmann1020",
   linkedin: "https://www.linkedin.com/in/matthewjlehmann/",
   email: "matthewjlehmann1@gmail.com",

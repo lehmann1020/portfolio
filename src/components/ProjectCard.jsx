@@ -1,3 +1,5 @@
+import TechIcon from "./TechIcon.jsx";
+
 function LinkButton({ href, children, primary, label }) {
   return (
     <a
@@ -84,8 +86,9 @@ export default function ProjectCard({ project }) {
           {stack.map((s) => (
             <li
               key={s}
-              className="rounded-full bg-surface px-2.5 py-0.5 text-xs font-medium text-muted ring-1 ring-line"
+              className="inline-flex items-center gap-2 rounded-full bg-surface px-3 py-1 text-sm font-medium text-muted ring-1 ring-line"
             >
+              <TechIcon name={s} />
               {s}
             </li>
           ))}

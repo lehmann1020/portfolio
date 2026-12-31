@@ -3,6 +3,7 @@ import Hero from "./components/Hero.jsx";
 import Section from "./components/Section.jsx";
 import ProjectCard from "./components/ProjectCard.jsx";
 import ResumeViewer from "./components/ResumeViewer.jsx";
+import TechIcon from "./components/TechIcon.jsx";
 import { useState } from "react";
 import { profile, about, skills, projects } from "./data/content.js";
 
@@ -54,8 +55,9 @@ export default function App() {
                   {g.items.map((item) => (
                     <li
                       key={item}
-                      className={`rounded-full bg-white px-2.5 py-0.5 text-xs font-medium text-ink ring-1 ${t.chip}`}
+                      className={`inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-sm font-medium text-ink ring-1 ${t.chip}`}
                     >
+                      <TechIcon name={item} />
                       {item}
                     </li>
                   ))}

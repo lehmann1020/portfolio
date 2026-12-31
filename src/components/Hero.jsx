@@ -13,23 +13,6 @@ export default function Hero() {
             {profile.name}
           </h1>
           <p className="mt-6 text-lg leading-relaxed text-muted sm:text-xl">{profile.tagline}</p>
-
-          <div className="mt-9 flex flex-wrap gap-3 text-sm font-semibold">
-            <a
-              href="#projects"
-              className="rounded-lg bg-accent px-4 py-2.5 text-white shadow-sm hover:bg-sky-800"
-            >
-              View projects
-            </a>
-            <a
-              href={profile.github}
-              target="_blank"
-              rel="noreferrer"
-              className="rounded-lg bg-white px-4 py-2.5 text-ink shadow-sm ring-1 ring-line hover:ring-slate-300"
-            >
-              GitHub ↗
-            </a>
-          </div>
         </div>
 
         <img

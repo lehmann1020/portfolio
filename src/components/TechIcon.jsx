@@ -31,6 +31,7 @@ const brand = {
   Tailwind: siTailwindcss,
   "Tailwind CSS": siTailwindcss,
   Bootstrap: siBootstrap,
+  "React Bootstrap": siBootstrap,
   axios: siAxios,
   JavaScript: siJavascript,
   "HTML & CSS": siHtml5,

@@ -36,7 +36,7 @@ export const about = [
 ];
 
 export const skills = [
-  { group: "Front end", items: ["React", "JavaScript", "HTML & CSS", "Tailwind CSS", "Vite", "React Router"] },
+  { group: "Front end", items: ["React", "JavaScript", "HTML & CSS", "Tailwind CSS", "React Bootstrap", "Vite", "React Router"] },
   { group: "Back end", items: ["Python", "Django", "Django REST Framework", "Supabase", "REST APIs", "Token auth"] },
   { group: "Data", items: ["PostgreSQL", "Redis", "SQL migrations", "Row Level Security"] },
   { group: "DevOps", items: ["Docker", "Docker Compose", "Nginx", "AWS EC2", "GitHub Actions", "Vercel", "Render"] },
@@ -90,7 +90,7 @@ export const projects = [
     summary:
       "A store API: browse items, manage a cart and check out, behind token auth.",
     points: [
-      "47 automated tests covering auth, items, carts, permissions and the landing page",
+      "48 automated tests covering auth, items, carts, permissions, rate limiting and the landing page",
       "Users can only see and change their own cart items",
     ],
     stack: ["Django", "Django REST Framework", "PostgreSQL", "Docker", "Render"],
